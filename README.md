@@ -1,5 +1,9 @@
 # one-bowl-five-minutes-entry
 
+[![make.fun competition](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+[![make.fun rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/YiJiaYiDeSi/one-bowl-five-minutes-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+[![make.fun reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/YiJiaYiDeSi/one-bowl-five-minutes-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+
 Entry for the make.fun bounty "One Bowl, Five Minutes: Best High-Protein Snack":
 https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700
 
